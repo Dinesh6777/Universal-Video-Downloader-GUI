@@ -64,7 +64,7 @@ dotnet publish -c Release -r win-x64 --self-contained true -p:PublishSingleFile=
 
 ---
 ## ❤️Donate
-* Paypal: NA
+* BuyMeACoffee: [https://buymeacoffee.com/dineshkadali](https://buymeacoffee.com/dineshkadali)
 * Bitcoin: bc1qdy0p2ecg6cqhrn3v7n0hepu7md2fedsegz3m2j
 * Ethereum(ERC20): 0x6CB452DAb1C580Cc1395dF68f80e071E27102146
 ---
