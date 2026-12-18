@@ -7,12 +7,15 @@
 A portable, modern and simplistic graphical interface for the command line tool [`yt-dlp`](https://github.com/yt-dlp/yt-dlp) built with **C#** and **.NET 10 (WPF)** for Windows, Linux and Mac Builds and Kotlin for Android Mobile build.
 This utility provides a seamless way to download high-quality videos or entire playlists from YouTube, Facebook, and hundreds of other supported platforms.
 
-Youtube Demo : https://www.youtube.com/watch?v=D62cByaoq30
+- Youtube Demo : https://www.youtube.com/watch?v=D62cByaoq30
+- Official Website: https://universalvideodownloader.pages.dev/
 
 <img width="600" height="500" alt="image" src="https://github.com/user-attachments/assets/ca293dd1-7f3e-4970-8abe-a701356af1ad" />
 
 ---
-## [Download - check releases here](https://github.com/Dinesh6777/Universal-Video-Downloader-GUI/releases)
+
+## [Download from Official website](https://universalvideodownloader.pages.dev/#downloads)
+## [Download from Github Releases ](https://github.com/Dinesh6777/Universal-Video-Downloader-GUI/releases)
 ---
 ## 🚀 Key Features
 *   Supports Android, Windows, Linux and Mac Platforms. A lightweight Android video downloader powered by yt-dlp with auto-engine updates, 8K & MP3 extraction, playlist auto-sorting, and seamless public storage access.
