@@ -16,7 +16,6 @@ This utility provides a seamless way to download high-quality videos or entire p
 ---
 
 ## [Download from Official website](https://universalvideodownloader.pages.dev/#downloads)
-## [Download from Github Releases ](https://github.com/Dinesh6777/Universal-Video-Downloader-GUI/releases)
 ---
 ## 🚀 Key Features
 *   Supports Android, Windows, Linux and Mac Platforms. A lightweight Android video downloader powered by yt-dlp with auto-engine updates, 8K & MP3 extraction, playlist auto-sorting, and seamless public storage access.
